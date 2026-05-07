@@ -1,0 +1,23 @@
+.card{
+    max-height: 18rem;
+    width: 20rem;
+    max-width: 100%;
+    cursor: pointer;
+    user-select: none;
+}
+
+.card-body{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card img{
+    object-fit: contain;
+    margin-bottom: auto;
+    height: 75%;
+}
+
+.card:is(#RTU) img.card-img{
+    filter: brightness(0) invert(1);
+}

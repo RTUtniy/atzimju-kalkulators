@@ -1,0 +1,45 @@
+table{
+    width: fit-content !important;
+    max-width: calc(100% - 3em) !important;
+    margin: auto !important;
+}
+
+td.vector input {
+    width: 4.5em;
+    display: inline-block;
+    margin-inline-end: 0.5em;
+}
+
+td.matrix input.my {
+    width: 4.5em;
+    display: inline-block;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+td.matrix input.ceil {
+    width: 4.5em;
+    display: inline-block;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    margin-inline-end: 0.5em;
+    margin-left: -1px;
+    &:not(:focus){
+        border-left-color: #0000;
+    }
+}
+
+td.percentage:after {
+    content: "%";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    height: fit-content;
+    margin: auto;
+    right: 2.5em;
+    pointer-events: none;
+}
+
+td.percentage {
+    position: relative;
+}

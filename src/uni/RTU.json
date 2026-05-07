@@ -1,0 +1,20 @@
+{
+    "666805": {
+        "inUni_courseID": "DE0915",
+        "courseLink": "https://stud.rtu.lv/rtu/discpub/o.38029",
+        "name": "Risinājumu algoritmizēšana un programmēšana",
+        "code": "30%<Eksāmens>(4)[10]{num};20%<Kontroldarbs>{num};35%<Pirmo 12 laboratorijas darbu vid. aritm.>{nce};15%<13. laboratorijas darba punkti>{num}"
+    },
+    "666613": {
+        "inUni_courseID": "DA0366",
+        "courseLink": "https://stud.rtu.lv/rtu/discpub/o.38020",
+        "name": "Ievads fizikā",
+        "code": "1p<Pirmais pārbaudes darbs>{%};1p<Otrias pārbaudes darbs>{%};1p<Trešais pārbaudes darbs>{%}"
+    },
+    "666673": {
+        "inUni_courseID": "DE0130",
+        "courseLink": "https://stud.rtu.lv/rtu/discpub/o.35037",
+        "name": "Datoru tīkli",
+        "code": "10%<Testi lekciju laikā>{num}[10];50%<Praktisko darbu punkti>{num}[50];15%<Personīgais projekts>{num}[15];20%<Zināšanu pārbaudes tests>{num}[20];20%<Eksāmens>{num}[20]"
+    }
+}
